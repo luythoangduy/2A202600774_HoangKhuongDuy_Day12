@@ -107,3 +107,5 @@ Chúng tôi đã chuẩn bị đầy đủ tài liệu hướng dẫn:
 2. **Trong lab:** Làm theo từng Part, tham khảo [QUICK_REFERENCE.md](QUICK_REFERENCE.md)
 3. **Gặp lỗi:** Xem [TROUBLESHOOTING.md](TROUBLESHOOTING.md)
 4. **Sau lab:** Nộp Part 6 Final Project để chấm điểm
+
+# 2A202600774_HoangKhuongDuy_Day12
